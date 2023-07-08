@@ -11,13 +11,13 @@ Get the hang of the powerful Messenger Pro features in the blink of an eye by sw
 
 </details>
 
-## Prevent seen indicator
+## Prevent Seen Indicator
 
 Stealth mode activated! Sneak into conversations: view images, listen to audios, download files, scroll as much as you want without sending the seen indicator!
 
 To activate, press the "eye" button in the toolbar, or turn on switch under Settings > Features
 
-## Prevent typing indicator
+## Prevent Typing Indicator
 
 Write your message in ease, no one can see your typing indicator ;)
 
