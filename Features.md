@@ -61,14 +61,20 @@ Yes, Messenger Pro also works as a tasker plugin! Compatible with Tasker, Macrod
 
 <details>
 <summary>Events</summary>
+
 - On message received
+
 - On typing indicator received
+
 </details>
 
 <details>
 <summary>Actions</summary>
+
 - Send message
+
 - React on message
+
 </details>
 
 More details on variables, configuration, etc, can be found in Tasker (or any automation app) !
