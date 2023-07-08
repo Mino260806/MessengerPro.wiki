@@ -1,8 +1,4 @@
-# Installation Instructions
-
---------
-
-## No root
+## No Root
 
 1. Uninstall your current messenger version
 

@@ -1,7 +1,3 @@
-# Features
-
-------
-
 *Suggestions are welcome*
 
 ## Messenger Pro Toolbar
