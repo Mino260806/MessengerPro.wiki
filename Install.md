@@ -1,13 +1,9 @@
 ## No Root
 
 1. Uninstall your current messenger version
-
 2. Go to latest version in releases section and download messenger.apk and mpro.apk
-
 3. Install both messenger.apk and mpro.apk
-
 4. Enable the module in LSPosed  
-
 5. Be Pro 😎
 
 ## Root
