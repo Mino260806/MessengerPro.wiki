@@ -84,5 +84,3 @@ More details on variables, configuration, etc, can be found in Tasker (or any au
 - Attach any file (see button on toolbar)
 
 - Replace messenger integrated camera with default camera (see Settings > Features) 
-
-
