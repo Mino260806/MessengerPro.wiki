@@ -10,9 +10,11 @@
 
 3. Install the downloaded apks
 
-4. Enable the module in LSPosed / Edxposed / Xposed
+4. BEFORE ENABLING MODULE Login in messenger
 
-5. Be Pro 😎
+5. Enable the module in LSPosed / Edxposed / Xposed
+
+6. Be Pro 😎
 
 **IMPORTANT:** [disable auto updates in messenger settings AND play store](https://www.facebook.com/help/messenger-app/129036164155615?cms_platform=android-app&helpref=platform_switcher "https://www.facebook.com/help/messenger-app/129036164155615?cms_platform=android-app&helpref=platform_switcher")
 
