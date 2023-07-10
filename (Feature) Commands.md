@@ -1,10 +1,12 @@
 ## Overview
 
-Messenger Pro commands offer a way to seamlessly execute actions / fetch results from within a conversation.
+Messenger Pro commands offer a way to seamlessly execute actions / fetch results from within a conversation
 
 \*[argument] → required argument
 
 [argument] → optional argument
+
+## Commands Documentation
 
 ### Define / pronounce word
 
