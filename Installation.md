@@ -8,7 +8,7 @@
    
    - Android 8 and less → messenger-lollipop.apk and mpro.apk
 
-3. Install both messenger.apk and mpro.apk
+3. Install the downloaded apks
 
 4. Enable the module in LSPosed  
 
@@ -26,6 +26,6 @@
    
    - Android 8 and less → messenger-lollipop-noroot.apk and mpro.apk
 
-3. Install messenger-noroot.apk and mpro.apk  
+3. Install the downloaded apks
 
 4. Be Pro 😎
