@@ -4,6 +4,8 @@
 
 Get the hang of the powerful Messenger Pro features in the blink of an eye by swiping from any direction (configurable) !
 
+Long press any button to see its function
+
 <details>
 <summary>Preview</summary>
 
