@@ -6,7 +6,7 @@ To launch Messenger Pro settings you can either
 
 - Long press (1s) on topmost section (where "Chats" word in home screen)
 
-- Tap settings icon in toolbar
+- Tap settings icon in toolbar (to show toolbar swipe from right border by default, you may have to temporarily disable navigation gestures)
 
 ### Configure Toolbar
 
