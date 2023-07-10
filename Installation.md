@@ -18,14 +18,20 @@
 
 ## No Root
 
+### Android 9 or above
+
 1. Uninstall all facebook apps AND messenger
 
 2. Go to latest version in releases section and download
    
-   - Android 9 and more → messengerxxx-pie-noroot.apk and mpro.apk
-   
-   - Android 8 and less → messengerxxx-lollipop-noroot.apk and mpro.apk
+   - messengerxxx-pie-noroot.apk and mpro.apk
 
 3. Install the downloaded apks
 
 4. Be Pro 😎
+
+### Android 8 or less
+
+We haven't been able to test Messenger Pro on android 8 and less, due to the lack of testers. But in theory, it should work with *VirtualXposed* or other non root Xposed methods.
+
+Please let us know if you were able to test it
