@@ -4,9 +4,9 @@
 
 2. Go to latest version in releases section and download
    
-   - Android 9 and more → messenger-pie.apk and mpro.apk
+   - Android 9 and more → messengerxxx-pie.apk and mpro.apk
    
-   - Android 8 and less → messenger-lollipop.apk and mpro.apk
+   - Android 8 and less → messengerxxx-lollipop.apk and mpro.apk
 
 3. Install the downloaded apks
 
@@ -22,9 +22,9 @@
 
 2. Go to latest version in releases section and download
    
-   - Android 9 and more → messenger-pie-noroot.apk and mpro.apk
+   - Android 9 and more → messengerxxx-pie-noroot.apk and mpro.apk
    
-   - Android 8 and less → messenger-lollipop-noroot.apk and mpro.apk
+   - Android 8 and less → messengerxxx-lollipop-noroot.apk and mpro.apk
 
 3. Install the downloaded apks
 
