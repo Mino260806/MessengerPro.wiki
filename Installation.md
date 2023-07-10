@@ -10,7 +10,7 @@
 
 3. Install the downloaded apks
 
-4. Enable the module in LSPosed  
+4. Enable the module in LSPosed / Edxposed / Xposed
 
 5. Be Pro 😎
 
