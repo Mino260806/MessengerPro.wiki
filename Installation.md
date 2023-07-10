@@ -2,7 +2,7 @@
 
 1. Uninstall your current messenger version
 
-2. Go to latest version in releases section and download
+2. Go to [latest release](https://github.com/Mino260806/MessengerPro/releases/latest) in releases section and download
    
    - Android 9 and more → messengerxxx-pie.apk and mpro.apk
    
@@ -22,7 +22,7 @@
 
 1. Uninstall all facebook apps AND messenger
 
-2. Go to latest version in releases section and download
+2. Go to [latest release](https://github.com/Mino260806/MessengerPro/releases/latest) in releases section and download
    
    - messengerxxx-pie-noroot.apk and mpro.apk
 
