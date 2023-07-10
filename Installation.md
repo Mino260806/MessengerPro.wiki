@@ -30,6 +30,8 @@
 
 4. Be Pro 😎
 
+**Note**: you may have to force close messenger after login, for Messenger Pro to take effect
+
 ### Android 8 or less
 
 We haven't been able to test Messenger Pro on android 8 and less, due to the lack of testers. But in theory, it should work with *VirtualXposed* or other non root Xposed methods.
