@@ -26,7 +26,8 @@
 
 2. Go to [latest release](https://github.com/Mino260806/MessengerPro/releases/latest) in releases section and download
    
-   - messengerxxx-pie-noroot.apk and mpro.apk
+   - aarch64 → messengerxxx-pie-noroot.apk and mpro.apk
+   - armv7a →  messengerxxx-lollipop-noroot.apk and mpro.apk
 
 3. Install the downloaded apks
 
