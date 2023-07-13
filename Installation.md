@@ -8,7 +8,7 @@
    
    - Android 8 and less → messengerxxx-lollipop.apk and mpro.apk
 
-3. Install messenger
+3. Install messenger (messengerxxx-....apk)
 
 4. BEFORE INSTALLING MODULE Login in messenger
 
@@ -31,11 +31,11 @@
    - aarch64 → messengerxxx-pie-noroot.apk and mpro.apk
    - armv7a →  messengerxxx-lollipop-noroot.apk and mpro.apk
 
-3. Install messenger
+3. Install messenger (messengerxxx-....apk)
 
 4. BEFORE INSTALLING MODULE Login in messenger
 
-5. Install module
+5. Install module (mpro.apk)
 
 6. Force close messenger and reopen it
 
