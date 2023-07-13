@@ -8,13 +8,15 @@
    
    - Android 8 and less → messengerxxx-lollipop.apk and mpro.apk
 
-3. Install the downloaded apks
+3. Install messenger
 
-4. BEFORE ENABLING MODULE Login in messenger
+4. BEFORE INSTALLING MODULE Login in messenger
 
-5. Enable the module in LSPosed / Edxposed / Xposed
+5. Install module (mpro.apk) and enable in LSPosed / Edxposed / Xposed
 
-6. Be Pro 😎
+6. Force close messenger and reopen it
+
+7. Be Pro 😎
 
 **IMPORTANT:** [disable auto updates in messenger settings AND play store](https://www.facebook.com/help/messenger-app/129036164155615?cms_platform=android-app&helpref=platform_switcher "https://www.facebook.com/help/messenger-app/129036164155615?cms_platform=android-app&helpref=platform_switcher")
 
@@ -29,9 +31,15 @@
    - aarch64 → messengerxxx-pie-noroot.apk and mpro.apk
    - armv7a →  messengerxxx-lollipop-noroot.apk and mpro.apk
 
-3. Install the downloaded apks
+3. Install messenger
 
-4. Be Pro 😎
+4. BEFORE INSTALLING MODULE Login in messenger
+
+5. Install module
+
+6. Force close messenger and reopen it
+
+7. Be Pro 😎
 
 **Note**: you may have to force close messenger after login, for Messenger Pro to take effect
 
